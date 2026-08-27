@@ -102,5 +102,3 @@ My broader engineering interests focus on backend and distributed systems, inclu
 * Distributed systems
 * Software design and scalability
 
-```
-```
